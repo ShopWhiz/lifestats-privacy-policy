@@ -1,6 +1,7 @@
 Terms & Conditions
 
 Last updated: December 2026
+
 Welcome to LifeStats. By downloading or using this application, you agree to these Terms & Conditions. If you do not agree, please discontinue using the app.
 
 1. About the App
